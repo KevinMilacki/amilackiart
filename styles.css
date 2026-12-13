@@ -113,6 +113,14 @@ a {
     padding-bottom: 10rem;
 }
 
+.front_container a {
+    text-align:center;
+    font-size: 4rem;
+    color:#383838;
+    font-weight: 100;
+    padding-bottom: 4 rem;
+}
+
 
 .tile-set {
     width: 300px;
